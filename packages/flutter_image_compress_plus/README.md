@@ -1,5 +1,7 @@
 # flutter_image_compress_plus
 
+# 技术支持邮箱(1539841933@qq.com)。
+
 [![ImageCompress](https://img.shields.io/badge/fluttercandies-ImageCompress-blue.svg)](https://github.com/fluttercandies/flutter_image_compress)
 [![pub package](https://img.shields.io/pub/v/flutter_image_compress_plus.svg)](https://pub.dartlang.org/packages/flutter_image_compress_plus)
 [![GitHub license](https://img.shields.io/github/license/fluttercandies/flutter_image_compress?style=flat-square)](https://github.com/fluttercandies/flutter_image_compress/blob/main/LICENSE)

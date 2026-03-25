@@ -1,7 +1,7 @@
 name: flutter_image_compress_ohos
 description: OpenHarmony implementation of the flutter_image_compress_plus plugin.
-version: 0.0.3
-repository: https://github.com/fluttercandies/flutter_image_compress
+version: 0.1.0
+repository: https://github.com/HanQiGod/flutter_image_compress_plus/tree/main/packages/flutter_image_compress
 topics:
   - image-compress
   - ohos
@@ -15,7 +15,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_image_compress_platform_interface: ^1.0.5
+  flutter_image_compress_platform_interface: ^1.1.0
 
 dev_dependencies:
   flutter_test:

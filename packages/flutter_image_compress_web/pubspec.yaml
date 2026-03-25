@@ -1,7 +1,7 @@
 name: flutter_image_compress_web
 description: The web implementation of `flutter_image_compress_plus`.
-version: 0.1.5
-repository: https://github.com/fluttercandies/flutter_image_compress
+version: 0.2.0
+repository: https://github.com/HanQiGod/flutter_image_compress_plus/tree/main/packages/flutter_image_compress
 
 environment:
   sdk: '>=2.12.0 <4.0.0'
@@ -13,7 +13,7 @@ dependencies:
   flutter_web_plugins:
     sdk: flutter
 
-  flutter_image_compress_platform_interface: ^1.0.5
+  flutter_image_compress_platform_interface: ^1.1.0
   web: ^1.1.0
 
 dev_dependencies:
