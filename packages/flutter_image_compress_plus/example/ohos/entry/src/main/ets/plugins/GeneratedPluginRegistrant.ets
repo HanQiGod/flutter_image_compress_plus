@@ -1,5 +1,5 @@
 import { FlutterEngine, Log } from '@ohos/flutter_ohos';
-import FlutterImageCompressOhosPlugin from 'flutter_image_compress_ohos';
+import FlutterImageCompressOhosPlugin from 'flutter_image_compress_plus_ohos';
 import PathProviderPlugin from 'path_provider_ohos';
 
 /**

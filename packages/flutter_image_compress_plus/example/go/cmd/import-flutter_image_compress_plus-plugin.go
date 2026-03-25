@@ -4,7 +4,7 @@ package main
 
 import (
 	flutter "github.com/go-flutter-desktop/go-flutter"
-	flutter_image_compress_plus "github.com/fluttercandies/flutter_image_compress_plus/go"
+	flutter_image_compress_plus "github.com/HanQiGod/flutter_image_compress_plus/go"
 )
 
 func init() {

@@ -2,8 +2,8 @@ import 'dart:async';
 import 'dart:typed_data' as typed_data;
 
 import 'package:flutter/services.dart';
-import 'package:flutter_image_compress_platform_interface/flutter_image_compress_platform_interface.dart';
-export 'package:flutter_image_compress_platform_interface/flutter_image_compress_platform_interface.dart';
+import 'package:flutter_image_compress_plus_platform_interface/flutter_image_compress_plus_platform_interface.dart';
+export 'package:flutter_image_compress_plus_platform_interface/flutter_image_compress_plus_platform_interface.dart';
 
 /// Image Compress plugin.
 ///

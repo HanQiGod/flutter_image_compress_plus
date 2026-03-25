@@ -2,10 +2,10 @@
 
 # 技术支持邮箱(1539841933@qq.com)。
 
-[![ImageCompress](https://img.shields.io/badge/fluttercandies-ImageCompress-blue.svg)](https://github.com/fluttercandies/flutter_image_compress)
-[![pub package](https://img.shields.io/pub/v/flutter_image_compress_plus.svg)](https://pub.dartlang.org/packages/flutter_image_compress_plus)
-[![GitHub license](https://img.shields.io/github/license/fluttercandies/flutter_image_compress?style=flat-square)](https://github.com/fluttercandies/flutter_image_compress/blob/main/LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/fluttercandies/flutter_image_compress.svg?style=social&label=Stars)](https://github.com/fluttercandies/flutter_image_compress)
+[![ImageCompress](https://img.shields.io/badge/package-flutter__image__compress__plus-blue.svg)](https://github.com/HanQiGod/flutter_image_compress_plus)
+[![pub package](https://img.shields.io/pub/v/flutter_image_compress_plus.svg)](https://pub.dev/packages/flutter_image_compress_plus)
+[![GitHub license](https://img.shields.io/github/license/HanQiGod/flutter_image_compress_plus?style=flat-square)](https://github.com/HanQiGod/flutter_image_compress_plus/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/HanQiGod/flutter_image_compress_plus.svg?style=social&label=Stars)](https://github.com/HanQiGod/flutter_image_compress_plus)
 [![Awesome Flutter](https://img.shields.io/badge/Awesome-Flutter-blue.svg?longCache=true&style=flat-square)](https://stackoverflow.com/questions/tagged/flutter?sort=votes)
 [![FlutterCandies](https://pub.idqqimg.com/wpa/images/group.png)](https://jq.qq.com/?_wv=1027&k=5bcc0gy)
 
@@ -87,7 +87,7 @@ import 'package:flutter_image_compress_plus/flutter_image_compress_plus.dart';
 
 Use as:
 
-[See full example](https://github.com/fluttercandies/flutter_image_compress/blob/main/packages/flutter_image_compress_plus/example/lib/main.dart)
+[See full example](https://github.com/HanQiGod/flutter_image_compress_plus/blob/main/packages/flutter_image_compress_plus/example/lib/main.dart)
 
 There are several ways to use the library api.
 

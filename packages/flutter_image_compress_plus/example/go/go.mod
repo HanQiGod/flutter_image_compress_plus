@@ -5,7 +5,7 @@ go 1.13
 require (
 	github.com/chai2010/webp v1.1.0 // indirect
 	github.com/disintegration/imaging v1.6.2 // indirect
-	github.com/fluttercandies/flutter_image_compress_plus/go v0.0.0-00010101000000-000000000000
+	github.com/HanQiGod/flutter_image_compress_plus/go v0.0.0-00010101000000-000000000000
 	github.com/go-flutter-desktop/go-flutter v0.40.1
 	github.com/go-flutter-desktop/plugins/path_provider v0.4.0
 	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646 // indirect
@@ -13,4 +13,4 @@ require (
 	golang.org/x/image v0.5.0 // indirect
 )
 
-replace github.com/fluttercandies/flutter_image_compress_plus/go => ../../../flutter_image_compress_common/go
+replace github.com/HanQiGod/flutter_image_compress_plus/go => ../../../flutter_image_compress_plus_common/go

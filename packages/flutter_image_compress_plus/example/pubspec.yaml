@@ -13,8 +13,8 @@ dependencies:
 
   flutter_image_compress_plus:
     path: ../
-  # flutter_image_compress_web:
-  #   path: ../../flutter_image_compress_web
+  # flutter_image_compress_plus_web:
+  #   path: ../../flutter_image_compress_plus_web
   path_provider: ^2.0.0
   path_provider_ohos:
      git:

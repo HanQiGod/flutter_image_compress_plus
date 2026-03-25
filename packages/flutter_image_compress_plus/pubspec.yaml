@@ -1,5 +1,5 @@
 name: flutter_image_compress_plus
-description: Flutter 升级 3.35.7 之后，对 flutter_image_compress 插件的升级（After Flutter upgrade 3.35.7, the upgrade of flutter_image_compress plugins.）。
+description: Flutter 3.35.7+ 兼容版本的 flutter_image_compress_plus 插件（A Flutter 3.35.7+ compatible upgrade of flutter_image_compress.）。
 repository: https://github.com/HanQiGod/flutter_image_compress_plus/tree/main/packages/flutter_image_compress_plus
 version: 2.5.0
 
@@ -10,22 +10,22 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_image_compress_platform_interface: ^1.1.0
-  flutter_image_compress_common: ^1.1.0
-  flutter_image_compress_web: ^0.2.0
-  flutter_image_compress_macos: ^1.1.0
-  flutter_image_compress_ohos: ^0.1.0
+  flutter_image_compress_plus_platform_interface: ^1.1.0
+  flutter_image_compress_plus_common: ^1.1.0
+  flutter_image_compress_plus_web: ^0.2.0
+  flutter_image_compress_plus_macos: ^1.1.0
+  flutter_image_compress_plus_ohos: ^0.1.0
 
 flutter:
   plugin:
     platforms:
       android:
-        default_package: flutter_image_compress_common
+        default_package: flutter_image_compress_plus_common
       ios:
-        default_package: flutter_image_compress_common
+        default_package: flutter_image_compress_plus_common
       macos:
-        default_package: flutter_image_compress_macos
+        default_package: flutter_image_compress_plus_macos
       web:
-        default_package: flutter_image_compress_web
+        default_package: flutter_image_compress_plus_web
       ohos:
-        default_package: flutter_image_compress_ohos    
+        default_package: flutter_image_compress_plus_ohos    
